@@ -1,0 +1,140 @@
+========== Packet Processed ==========
+
+Packet ID      : P101
+Source         : R1
+Destination    : R2
+Priority       : 5
+Size           : 200 bytes
+Weight         : 3
+Scheduling Algorithm : Priority Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P201
+Source         : R2
+Destination    : R3
+Priority       : 5
+Size           : 400 bytes
+Weight         : 3
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P202
+Source         : R4
+Destination    : R5
+Priority       : 4
+Size           : 200 bytes
+Weight         : 1
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P203
+Source         : R1
+Destination    : R5
+Priority       : 3
+Size           : 900 bytes
+Weight         : 2
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P201
+Source         : R2
+Destination    : R5
+Priority       : 3
+Size           : 200 bytes
+Weight         : 3
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P202
+Source         : R3
+Destination    : R5
+Priority       : 1
+Size           : 300 bytes
+Weight         : 1
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P203
+Source         : R8
+Destination    : R10
+Priority       : 5
+Size           : 100 bytes
+Weight         : 2
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P101
+Source         : R2
+Destination    : R3
+Priority       : 3
+Size           : 100 bytes
+Weight         : 3
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P102
+Source         : R1
+Destination    : R4
+Priority       : 2
+Size           : 900 bytes
+Weight         : 1
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P103
+Source         : R3
+Destination    : R7
+Priority       : 3
+Size           : 200 bytes
+Weight         : 2
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P201
+Source         : R1
+Destination    : R3
+Priority       : 3
+Size           : 200 bytes
+Weight         : 3
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P202
+Source         : R4
+Destination    : R5
+Priority       : 2
+Size           : 200 bytes
+Weight         : 1
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+========== Packet Processed ==========
+
+Packet ID      : P203
+Source         : R6
+Destination    : R7
+Priority       : 1
+Size           : 900 bytes
+Weight         : 2
+Scheduling Algorithm : Weighted Round Robin Scheduling
+--------------------------------------
+Packet Processed 
+
+Packet ID          : P102
+Source Router      : R2
+Destination Router : R5
+Priority           : 2
+Packet Size        : 300 bytes
+Weight             : 1
+Remaining Turns    : 0
+Scheduling Algorithm : Weighted Round Robin
